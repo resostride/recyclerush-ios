@@ -1,0 +1,25 @@
+{
+  "shop_items": [
+    {
+      "id": 1,
+      "name": "Time Freeze",
+      "description": "Slows falling item speed for 15 seconds.",
+      "price": 100,
+      "effect_type": "time_freeze",
+      "effect_value": 15,
+      "is_active": true
+    }
+  ],
+  "subscription_plans": [
+    {
+      "id": "monthly",
+      "name": "Premium Monthly",
+      "description": "No ads and premium perks.",
+      "price_usd": 2.99,
+      "duration": "monthly",
+      "is_active": true,
+      "store_product_id_android": "recycle_rush_premium_monthly",
+      "store_product_id_ios": "recycle_rush_premium_monthly_ios"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Repository-level ignores
+# Keeps generated artifacts from both Flutter projects out of git.
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Flutter/Dart generated
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/.pub/
+**/.pub-cache/
+**/build/
+**/coverage/
+**/.packages
+
+# Android/Gradle generated
+**/android/.gradle/
+**/android/local.properties
+
+# Firebase and local env secrets
+**/.env
+**/.env.local
+**/*.jks
+**/*.keystore
+
+# Optional Firebase app config (uncomment if you do not want to track it)
+# **/android/app/google-services.json

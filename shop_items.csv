@@ -1,0 +1,10 @@
+item_id,display_name,description,price,effect_value,icon_name,source
+extra_life,Extra Life,"Start with 6 lives instead of 5",50,1,icon_heart,supabase/seed.sql
+time_freeze,Time Freeze,"Items fall 30% slower for 15 seconds",30,0.7,icon_clock,supabase/seed.sql
+magnet,Magnet,"Items snap to nearest correct bin when close",100,1.0,icon_magnet,supabase/seed.sql
+shield,Shield,"Blocks one wrong sort from losing a life",40,1.0,icon_shield,supabase/seed.sql
+
+# Additional doc-only seeds (Firestore doc IDs)
+# time_freeze,Time Freeze,"Freezes all falling items for 10 seconds",4,,⏱️,recycle_rush/CHANGES_TO_APPLY.md
+# auto_sort,Auto Sort,"Auto-corrects your next 5 wrong drops",4,,🧲,recycle_rush/CHANGES_TO_APPLY.md
+# streak_saver,Streak Saver,"Protects your combo on the next wrong sort",2,,🛡️,recycle_rush/CHANGES_TO_APPLY.md

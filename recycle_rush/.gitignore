@@ -1,0 +1,82 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code (optional - uncomment if needed)
+# .vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/app/google-services.json
+/android/.gradle/
+/android/.idea/
+/android/local.properties
+
+# Environment files (NEVER commit credentials)
+.env
+.env.local
+.env.*.local
+
+# IDE generated files
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Platform-specific files
+.packages
+.plugin_symlinks/
+.fvm/fvm_config.json
+
+# Temporary files
+*.orig
+*.rej
+*.tmp
+
+# Supabase local development
+supabase/.branches/
+supabase/.temp/
+
+# Generated files
+lib/generated_plugin_registrant.dart
+
+# Test coverage
+coverage/
+
+# Dependencies lockfile (usually safe to commit, but optional)
+# pubspec.lock
